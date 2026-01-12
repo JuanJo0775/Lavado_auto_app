@@ -4,7 +4,7 @@ from datetime import datetime
 
 class Vehiculo(db.Model):
     """Modelo para almacenar información de vehículos"""
-    __tablename__ = 'vehículos'
+    __tablename__ = 'vehiculos'
 
     Id = db.Column(db.Integer, primary_key=True)
     Placa = db.Column(db.String(20), unique=True, nullable=False, index=True)

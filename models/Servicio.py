@@ -9,7 +9,7 @@ class Servicio(db.Model):
     Id = db.Column(db.Integer, primary_key=True)
     Id_Empleado_Recibe = db.Column(db.Integer, db.ForeignKey('empleado.Id'))
     Id_Empleado_Lava = db.Column(db.Integer, db.ForeignKey('empleado.Id'))
-    Id_Tipovehículo = db.Column(db.Integer, db.ForeignKey('vehículos.Id'))
+    Id_Tipovehículo = db.Column(db.Integer, db.ForeignKey('vehiculos.Id'))
     Id_TipoLavado = db.Column(db.Integer, db.ForeignKey('tipo_lavado.Id'))
     Hora_Recibe = db.Column(db.Time, nullable=False)
     Hora_Entrega = db.Column(db.Time)

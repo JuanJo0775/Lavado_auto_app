@@ -6,7 +6,7 @@ class Config:
     """Configuración base"""
     # Conexión a MariaDB o MySQL
     SQLALCHEMY_DATABASE_URI = os.environ.get('DATABASE_URI',
-                                             'mysql+mysqlconnector://root:@localhost:3306/lavadoautos_base_cambios')
+                                             'mysql+mysqlconnector://root:@localhost:3306/autolavado')
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     SECRET_KEY = os.environ.get('SECRET_KEY', 'clave-secreta-predeterminada')
 
